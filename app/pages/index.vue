@@ -84,13 +84,16 @@ function togglePopOver(event: Event) {
       <div class="page_wrapper">
         <p class="body_text professional_summary">
           <strong
-            >UI+UX Strategist / Frontend Engineer with 20 years of experience
-            designing, rethinking, and building complex web applications.</strong
+            >Senior Frontend Engineer + UI/UX Strategist specializing in
+            designing, architecting, and guiding the vision for modern web
+            application development.</strong
           >
 
-          <br /><br />Andy Gaskin brings a broad cross-disciplinary perspective to
-          software, with an instinct for identifying problems-- before they appear
-          on the horizon. A dedicated practitioner of the
+          <br /><br />Andy Gaskin brings a broad cross-disciplinary perspective
+          to software, with an instinct for seeing the bigger picture, shaping
+          product direction with judgement and taste, and anticipating problems
+          before they appear on the horizon. <br /><br />A dedicated
+          practitioner of the
           <button
             type="button"
             class="definition"
@@ -101,8 +104,9 @@ function togglePopOver(event: Event) {
           >
             Don't Make Me Think
           </button>
-          philosophy, he believes the best applications clarify the path forward,
-          build trust, and leave customers thinking, "Hey, that wasn't so bad."
+          philosophy, he believes the best applications begin with design
+          excellence, then build trust, and ultimately leave our customers
+          saying, "Hey, that wasn't so bad!"
         </p>
 
         <AppSocialLinks />
